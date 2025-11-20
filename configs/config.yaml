@@ -1,0 +1,15 @@
+server:
+  port: 8080
+  mode: production
+
+security:
+  kms_provider: aws-kms
+  jwt_secret: "replace-with-secure-secret"
+
+database:
+  postgres_url: "postgres://user:pass@localhost:5432/paxeer_wallet"
+  redis_url: "redis://localhost:6379"
+
+network:
+  paxeer_endpoint: "https://api.paxeer.network"
+  opennet_endpoint: "https://api.opennet.io"
