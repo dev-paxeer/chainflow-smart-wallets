@@ -1,0 +1,26 @@
+{
+  "name": "chainflow-smart-wallets",
+  "version": "1.0.0",
+  "description": "The Smart Wallet Backbone of the Capital Layer",
+  "keywords": [
+    "waallet",
+    "web3",
+    "crypto",
+    "contract"
+  ],
+  "homepage": "https://github.com/dev-paxeer/chainflow-smart-wallets#readme",
+  "bugs": {
+    "url": "https://github.com/dev-paxeer/chainflow-smart-wallets/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-paxeer/chainflow-smart-wallets.git"
+  },
+  "license": "MIT",
+  "author": "ChainFLow Labs, Inc",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
